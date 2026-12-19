@@ -1,0 +1,22 @@
+COMO ATIVAR A LOOST IA NO SEU SITE (PASSO A PASSO)
+
+1. Gere uma chave gratuita da API do Gemini:
+   - Acesse: https://aistudio.google.com/apikey
+   - Entre com sua conta Google e clique em "Create API key"
+   - Copie a chave gerada (NÃO coloque ela dentro do index.html!)
+
+2. Suba esta pasta para o Netlify:
+   - Extraia este .zip em uma pasta no seu computador
+   - Acesse https://app.netlify.com/drop (ou o painel do seu site no Netlify)
+   - Arraste a pasta extraída (que contém index.html, netlify.toml e a pasta netlify)
+
+3. Cadastre sua chave no Netlify:
+   - No painel do seu site no Netlify, vá em:
+     Site configuration -> Environment variables -> Add a variable
+   - Key (nome): GEMINI_API_KEY
+   - Value (valor): cole a chave que você copiou no passo 1
+   - Clique em Save
+
+4. Republique o site uma vez:
+   - Vá em Deploys -> Trigger deploy -> Deploy site
+   - Pronto! O chat da Loost IA vai responder qualquer visitante de verdade.
